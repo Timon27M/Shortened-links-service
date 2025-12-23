@@ -9,6 +9,7 @@ public class UrlValidationService {
       ColorPrint.printlnRed("Ссылка недоступна: Срок жизни ссылки истек, ссылка удалена");
       return false;
     }
+
     if (!UrlLimitService.checkLimitUrl(urlInfo)) {
       ColorPrint.printlnRed("Ссылка недоступна: Лимит переходов исчерпан.");
       return false;
